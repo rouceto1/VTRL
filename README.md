@@ -1,5 +1,3 @@
-# CURRENTLY under construction until RAL paper decision
-
 # Visual Teach Repeat and Learn (VTRL) pipeline
 
 This pipeline was made as an investigation into self-learning capabilities for mobile robotics.
@@ -8,6 +6,23 @@ The pipeline uses Feature Matching (FM) to establish pixel shifts between images
 For each subsequent drive through the environment, the NN provides course pixel shift probabilities which are used to enhance the FM.
 This scheme continues by incrementally teaching the NN from the acquired data.
 IT also continues to explore the enviroment.
+
+## Citation
+
+This code accompanies the paper [Predictive Data Acquisition for Lifelong Visual Teach, Repeat and Learn](https://doi.org/10.1109/LRA.2024.3421193), IEEE Robotics and Automation Letters, 2024. If you use it, please cite:
+
+```bibtex
+@article{roucek2024predictive,
+  author  = {Rou{\v{c}}ek, Tom{\'a}{\v{s}} and Rozsyp{\'a}lek, Zden{\v{e}}k and Blaha, Jan and Ulrich, Ji{\v{r}}{\'i} and Krajn{\'i}k, Tom{\'a}{\v{s}}},
+  title   = {Predictive Data Acquisition for Lifelong Visual Teach, Repeat and Learn},
+  journal = {IEEE Robotics and Automation Letters},
+  volume  = {9},
+  number  = {11},
+  pages   = {10042--10049},
+  year    = {2024},
+  doi     = {10.1109/LRA.2024.3421193}
+}
+```
 
 ## Datasets
 

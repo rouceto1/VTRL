@@ -1,17 +1,37 @@
-# This CITATION.cff file was generated with cffinit.
-# Visit https://bit.ly/cffinit to generate yours today!
-
 cff-version: 1.2.0
 title: 'Visual Teach, Repeat and Learn (VTRL)'
 message: >-
-  If you use this software, please cite it using the
-  metadata from this file.
+  If you use this software, please cite the paper below.
 type: software
 authors:
   - given-names: Tomáš
     family-names: Rouček
     orcid: 'https://orcid.org/0000-0003-3598-1630'
-identifiers:
-  - type: url
-    value: 'https://github.com/rouceto1/VTRL'
 repository-code: 'https://github.com/rouceto1/VTRL'
+preferred-citation:
+  type: article
+  title: 'Predictive Data Acquisition for Lifelong Visual Teach, Repeat and Learn'
+  authors:
+    - given-names: Tomáš
+      family-names: Rouček
+      orcid: 'https://orcid.org/0000-0003-3598-1630'
+    - given-names: Zdeněk
+      family-names: Rozsypálek
+      orcid: 'https://orcid.org/0000-0002-1791-447X'
+    - given-names: Jan
+      family-names: Blaha
+      orcid: 'https://orcid.org/0000-0002-4900-1085'
+    - given-names: Jiří
+      family-names: Ulrich
+      orcid: 'https://orcid.org/0000-0001-9754-6728'
+    - given-names: Tomáš
+      family-names: Krajník
+      orcid: 'https://orcid.org/0000-0002-4408-7916'
+  journal: 'IEEE Robotics and Automation Letters'
+  volume: 9
+  issue: 11
+  start: 10042
+  end: 10049
+  year: 2024
+  month: 11
+  doi: '10.1109/LRA.2024.3421193'
