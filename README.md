@@ -7,6 +7,19 @@ For each subsequent drive through the environment, the NN provides course pixel 
 This scheme continues by incrementally teaching the NN from the acquired data.
 IT also continues to explore the enviroment.
 
+## TL;DR
+
+A teach-and-repeat robot that labels its own training data and decides where to go next to collect it.
+Each iteration of the loop:
+
+1. **Drive & collect.** The robot (or the dataset replay) visits places chosen by the current timetable, navigating with the current model.
+2. **Annotate.** Feature matching, guided by the siamese NN, estimates the pixel shift between the new images and the map, which gives training pairs without any human labels.
+3. **Learn.** The NN is retrained on the new pairs (optionally starting from the previous weights).
+4. **Evaluate.** For every place, the pipeline measures how ambiguous the model's predictions are there.
+5. **Plan.** The ambiguities become preferences for each place, and a scheduler turns them into the next timetable within the limits on uptime and duty cycle.
+
+Then it repeats: places where the model is unsure get visited more often, so the dataset stays balanced and up to date as the environment changes.
+
 ## Citation
 
 This code accompanies the paper [Predictive Data Acquisition for Lifelong Visual Teach, Repeat and Learn](https://doi.org/10.1109/LRA.2024.3421193), IEEE Robotics and Automation Letters, 2024. If you use it, please cite:
